@@ -1,6 +1,6 @@
 # Hey, I’m Manjil 👋
 
-**Full-stack engineer** · Canterbury, UK · [Portfolio](https://manjilghale.com/) · [LinkedIn](https://www.linkedin.com/in/manjilghale/)
+**Full-stack engineer** · UK · [Portfolio](https://manjilghale.com/) · [LinkedIn](https://www.linkedin.com/in/manjilghale/)
 
 I started out building WordPress sites. I’m just as happy building a dashboard as I am digging into the SQL behind it.
 
